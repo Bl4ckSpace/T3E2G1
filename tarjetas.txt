@@ -1,0 +1,5 @@
+     1     2     3
+A    AL    GB    PP
+B    RR    VH    NH
+C    BN    BY    PK
+D    OR    HR    ME
